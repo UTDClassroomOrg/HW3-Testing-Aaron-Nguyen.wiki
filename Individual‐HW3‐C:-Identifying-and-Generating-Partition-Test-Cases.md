@@ -1,11 +1,15 @@
 ### Partition for k (Input Size):
 P1: k <= 0 (Invalid range, returns 0)
+
 P2: 0 < k <= list.length (Valid range, partial average)
+
 P3: k > list.length (Whole list average)
 
 ### Partition for list (Array Content):
 L1: Empty list (list.length == 0)
+
 L2: Single-element list (list.length == 1)
+
 L3: Multiple elements (list.length > 1)
 
 | Test Case ID | Partition| Input | Expected Output | Reasoning |
